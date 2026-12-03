@@ -99,8 +99,9 @@ Documenting my programming journey through Phitron with coding exercises, practi
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Samihashama-123&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Samihashama-123&layout=compact&theme=tokyonight&hide_border=true" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=Samihashama-123&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Samihashama-123&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
